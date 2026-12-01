@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>粉嶺救恩書院　中四　2026-2027年度第一學期評估　資訊及通訊科技科　錯題分析</title>
+<style>
+:root {
+  --navy: #09254A;
+  --navy-2: #0E3568;
+  --cyan: #6DCFF6;
+  --cyan-dim: #D7F3FD;
+  --body: #3A3548;
+  --muted: #5C5668;
+  --line: #D5DCE6;
+  --bg: #F3F6FB;
+  --card: #FFFFFF;
+  --ok: #1B6B4A;
+  --ok-bg: #E6F6EE;
+  --weak: #8A3B1E;
+  --weak-bg: #FDEDE6;
+  --mid: #6A4B12;
+  --mid-bg: #FFF4D6;
+  --shadow: 0 8px 28px rgba(9, 37, 74, 0.08);
+  --radius: 16px;
+  --font: "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", "PingFang TC",
+          "Source Han Sans TC", "Heiti TC", "Segoe UI", sans-serif;
+  --mono: "Noto Sans Mono", "Sarasa Mono TC", "Microsoft JhengHei", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--body);
+  background: var(--bg);
+  line-height: 1.65;
+  font-size: 16.5px;
+}
+a { color: var(--navy-2); }
+.skip {
+  position: absolute; left: -999px; top: 0;
+}
+.skip:focus {
+  left: 12px; top: 12px; z-index: 100;
+  background: #fff; color: var(--navy); padding: 8px 12px; border-radius: 8px;
+}
+header.hero {
+  background: linear-gradient(160deg, #09254A 0%, #0C3A6E 70%, #0A2D56 100%);
+  color: #fff;
+  padding: 28px 20px 36px;
+  border-bottom: 6px solid var(--cyan);
+}
+.hero-inner, .wrap { max-width: 1080px; margin: 0 auto; }
+.kicker {
+  letter-spacing: 0.12em;
+  font-size: 13px;
+  color: var(--cyan);
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+header.hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.35rem, 2.6vw, 1.9rem);
+  line-height: 1.35;
+  font-weight: 800;
+}
+header.hero .sub {
+  margin: 0;
+  color: #E8F7FF;
+  font-size: 15.5px;
+}
+header.hero .meta {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pill {
+  display: inline-block;
+  background: rgba(109, 207, 246, 0.16);
+  border: 1px solid rgba(109, 207, 246, 0.45);
+  color: #F4FCFF;
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-size: 13px;
+}
+.wrap { padding: 22px 16px 120px; }
+.intro, .panel, .result, .group {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid #E6EBF3;
+}
+.intro { padding: 20px 22px; margin-bottom: 20px; }
+.intro h2 { margin: 0 0 10px; color: var(--navy); font-size: 1.15rem; }
+.intro p { margin: 0 0 0.7em; }
+.intro p:last-child { margin-bottom: 0; }
+.note {
+  background: var(--cyan-dim);
+  border-left: 4px solid var(--navy);
+  padding: 10px 14px;
+  border-radius: 0 10px 10px 0;
+  color: var(--navy);
+  font-size: 15px;
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 0 0 16px;
+}
+.seg {
+  display: flex;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.seg button {
+  border: 0;
+  background: transparent;
+  color: var(--navy);
+  font: inherit;
+  font-weight: 700;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.seg button[aria-selected="true"] {
+  background: var(--navy);
+  color: #fff;
+}
+.btn {
+  font: inherit;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 9px 16px;
+  cursor: pointer;
+  border: 2px solid var(--navy);
+  background: var(--navy);
+  color: #fff;
+}
+.btn:hover { background: var(--navy-2); }
+.btn.ghost {
+  background: #fff;
+  color: var(--navy);
+}
+.btn.ghost:hover { background: var(--cyan-dim); }
+.btn.soft {
+  background: var(--cyan);
+  border-color: var(--cyan);
+  color: var(--navy);
+}
+.btn.soft:hover { filter: brightness(0.97); }
+.btn:focus-visible, .seg button:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 2px;
+}
+.counts {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 14.5px;
+}
+.panel { padding: 8px 0 16px; margin-bottom: 20px; }
+.panel h2 {
+  margin: 0;
+  padding: 16px 22px 8px;
+  color: var(--navy);
+  font-size: 1.2rem;
+}
+.panel .lead {
+  margin: 0 22px 12px;
+  color: var(--muted);
+  font-size: 14.5px;
+}
+.q-row, .sub-row {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: start;
+  padding: 10px 22px;
+  border-top: 1px solid #EEF2F7;
+}
+.q-row:hover, .sub-row:hover { background: #F7FBFE; }
+.q-row.checked, .sub-row.checked { background: #FFF6F0; }
+.q-num {
+  font-weight: 800;
+  color: var(--navy);
+  padding-top: 2px;
+}
+.q-label { min-width: 0; }
+.q-label strong { color: var(--navy); font-weight: 700; }
+.q-label .hint { display: block; color: var(--muted); font-size: 13.5px; margin-top: 2px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; padding-top: 2px; }
+.tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy);
+  background: var(--cyan-dim);
+  border-radius: 999px;
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+.tag.suggest { background: var(--mid-bg); color: var(--mid); }
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin: 4px 0 0;
+  accent-color: var(--navy);
+  cursor: pointer;
+}
+label.tick {
+  cursor: pointer;
+  display: contents;
+}
+.group { margin: 12px 18px; padding-bottom: 8px; overflow: hidden; }
+.group > summary, .group-head {
+  list-style: none;
+  cursor: pointer;
+  padding: 12px 16px 8px;
+  font-weight: 800;
+  color: var(--navy);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.group > summary::-webkit-details-marker { display: none; }
+.group .marks { font-weight: 600; color: var(--muted); font-size: 13.5px; }
+.group-actions { padding: 0 16px 6px; }
+.linkish {
+  background: none; border: 0; color: var(--navy-2);
+  font: inherit; font-size: 13.5px; cursor: pointer; text-decoration: underline;
+  padding: 0;
+}
+.sub-row { padding-left: 18px; padding-right: 16px; grid-template-columns: 36px minmax(0, 1fr); }
+code, .code {
+  font-family: var(--mono);
+  font-size: 0.95em;
+  background: #F0F4FA;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+.shapes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding: 4px 16px 12px;
+}
+@media (max-width: 720px) {
+  .shapes { grid-template-columns: 1fr 1fr; }
+  .q-row { grid-template-columns: 36px minmax(0, 1fr); }
+  .tags { justify-content: flex-start; grid-column: 2; }
+  .counts { margin-left: 0; width: 100%; }
+}
+.shape-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 8px 8px;
+  text-align: center;
+  background: #fff;
+}
+.shape-card.checked { background: #FFF6F0; border-color: #E8B59A; }
+.shape-card label {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--navy);
+}
+.shape-card svg { display: block; }
+.sticky-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 20;
+  background: rgba(255,255,255,0.96);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -8px 24px rgba(9,37,74,0.08);
+  padding: 12px 16px;
+}
+.sticky-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.sticky-inner .status { flex: 1; min-width: 200px; color: var(--navy); font-weight: 700; }
+.result { padding: 22px; margin-top: 8px; }
+.result h2 { color: var(--navy); margin: 0 0 8px; }
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 16px 0;
+}
+@media (max-width: 800px) {
+  .stat-grid { grid-template-columns: 1fr 1fr; }
+}
+.stat {
+  background: #F7FBFE;
+  border: 1px solid #E3EEF6;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.stat .k { color: var(--muted); font-size: 13px; }
+.stat .v { font-size: 1.45rem; font-weight: 800; color: var(--navy); line-height: 1.2; }
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin: 12px 0 20px;
+}
+.topic-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.topic-card h3 { margin: 0 0 6px; font-size: 15.5px; color: var(--navy); }
+.meter {
+  height: 8px;
+  background: #E6EBF3;
+  border-radius: 99px;
+  overflow: hidden;
+  margin: 8px 0 6px;
+}
+.meter > span { display: block; height: 100%; background: var(--navy); }
+.topic-card.strong { background: var(--ok-bg); border-color: #B8E0CB; }
+.topic-card.strong .meter > span { background: var(--ok); }
+.topic-card.weak { background: var(--weak-bg); border-color: #F0C4B0; }
+.topic-card.weak .meter > span { background: var(--weak); }
+.topic-card.mid { background: var(--mid-bg); border-color: #F3D789; }
+.topic-card.mid .meter > span { background: #C4921A; }
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 1px 8px;
+  margin-left: 4px;
+}
+.badge.strong { background: var(--ok); color: #fff; }
+.badge.weak { background: var(--weak); color: #fff; }
+.badge.mid { background: #C4921A; color: #fff; }
+.block { margin: 22px 0; }
+.block h3 {
+  color: var(--navy);
+  border-bottom: 3px solid var(--cyan);
+  display: inline-block;
+  margin: 0 0 10px;
+  padding-bottom: 2px;
+}
+.item-explain {
+  border-top: 1px solid #EEF2F7;
+  padding: 10px 0;
+}
+.item-explain .ans {
+  font-weight: 800;
+  color: var(--navy);
+}
+.item-explain .book { color: var(--muted); font-size: 13.5px; }
+.plan ol { padding-left: 1.25em; }
+.plan li { margin: 0 0 10px; }
+.plan .self-check {
+  background: #F7FBFE;
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin-top: 6px;
+  font-size: 15px;
+}
+.congrats {
+  background: var(--ok-bg);
+  border: 1px solid #B8E0CB;
+  border-radius: 12px;
+  padding: 16px 18px;
+  color: var(--navy);
+}
+footer.page-foot {
+  max-width: 1080px;
+  margin: 8px auto 0;
+  padding: 0 16px 40px;
+  color: var(--muted);
+  font-size: 13.5px;
+}
+.hidden { display: none !important; }
+@media print {
+  body { background: #fff; font-size: 12.5pt; }
+  header.hero { border-bottom: 4px solid #09254A; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sticky-bar, .toolbar, .skip, .no-print { display: none !important; }
+  .wrap { padding: 12px 0 0; }
+  .panel, .intro, .group, .result { box-shadow: none; }
+  .tick-only { display: none !important; }
+  .print-show { display: block !important; }
+  .item-explain { break-inside: avoid; }
+  .btn { display: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="kicker">粉嶺救恩書院</p>
+    <h1>2026–2027 年度中四級第一學期評估<br>資訊及通訊科技科　錯題分析與溫習計劃</h1>
+    <p class="sub">試卷一　甲部＋乙部　｜　同學覆習用　｜　剔選答錯的題目，即可查看強弱項與個人溫習步驟</p>
+    <div class="meta">
+      <span class="pill">考試日期：2026 年 11 月 23 日（星期一）</span>
+      <span class="pill">作答時間：上午 8 時 10 分至 9 時 40 分</span>
+      <span class="pill">全卷 75 分（甲部 25 分＋乙部 50 分）</span>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="intro">
+    <h2>怎樣使用這份互動頁？</h2>
+    <p>請根據自己的答卷，<strong>剔選答錯或留空的題目</strong>（乙部可按小題或行剔選，只剔你錯過的部分即可）。沒有剔選的，會當作你答對了。</p>
+    <p>剔選完成後，按下方「產生我的分析」。頁面會顯示整體情況、你較掌握與較需溫習的課題，以及一份按本卷範圍而設、約一至兩個星期可用的溫習計劃。分析裏會說明錯題要點，並附正確答案，方便你對照學習；這裏不是完整評分參考，也不會列出每道選擇題的全部選項。</p>
+    <p class="note">你的剔選只會保存在<strong>這部電腦的瀏覽器</strong>內（localStorage），不會上傳到學校或任何伺服器，也無須填寫姓名、班別或學號。老師可以把這個檔案複製給同學，用瀏覽器開啟即可，無須上網。若要清除紀錄，請按「重設剔選」。</p>
+  </section>
+
+  <div class="toolbar tick-only">
+    <div class="seg" role="tablist" aria-label="試卷部分">
+      <button type="button" id="tab-A" role="tab" aria-selected="true" aria-controls="panel-A">甲部 25 題</button>
+      <button type="button" id="tab-B" role="tab" aria-selected="false" aria-controls="panel-B">乙部 4 大題</button>
+      <button type="button" id="tab-all" role="tab" aria-selected="false">全部顯示</button>
+    </div>
+    <p class="counts" id="live-counts">尚未剔選答錯題目。</p>
+  </div>
+
+  <section class="panel tick-only" id="panel-A" aria-labelledby="h-A">
+    <h2 id="h-A">甲部　多項選擇題（每題 1 分，共 25 分）</h2>
+    <p class="lead">只需剔選你答錯的題號。第 5、22 題在對卷時以「建議答案」說明，若你選了另一可討論的選項而被視為不正確，也可以剔選以便溫習該題要點。</p>
+    <div id="list-A"></div>
+  </section>
+
+  <section class="panel tick-only hidden" id="panel-B" aria-labelledby="h-B">
+    <h2 id="h-B">乙部　短答與長答（共 50 分）</h2>
+    <p class="lead">請按小題或行剔選。例如第 2 題 (A) 只錯過其中幾行，便只剔那幾行；第 3 題 (iv) 可分開剔「偽代碼」或「流程圖」。</p>
+    <div id="list-B"></div>
+  </section>
+
+  <div id="analysis-mount"></div>
+</main>
+
+<div class="sticky-bar no-print">
+  <div class="sticky-inner">
+    <div class="status" id="bar-status">剔選答錯的題目後，按「產生我的分析」。</div>
+    <button type="button" class="btn soft" id="btn-analyze">產生我的分析</button>
+    <button type="button" class="btn ghost" id="btn-print">列印／儲存分析</button>
+    <button type="button" class="btn ghost" id="btn-reset">重設剔選</button>
+  </div>
+</div>
+<footer class="page-foot">
+  <p>粉嶺救恩書院　資訊及通訊科技科　2026–2027 年度中四級第一學期評估　同學覆習頁。課題與頁碼僅來自本卷已教授範圍及對卷參考答案所引用的明德《資訊及通訊科技 D 計算思維與程式編寫》（2022 年版），並不另行擴展至尚未教授的編程語言課程。第 5、22 題為建議答案。本頁不會收集或傳送個人資料。</p>
+</footer>
+<script>
+"use strict";
+const STORAGE_KEY = "fkyc-s4-2026-27-ex1-wrong-ticks-v1";
+
+const TOPICS = {
+  problem: {
+    id: "problem",
+    name: "解難程序與計算思維",
+    short: "解難程序",
+    blurb: "界定問題、模式識別，以及解難的五個步驟。",
+    book: "課本：1.1 界定問題 P.5–6（例題 1.1、測試站 1.1）；1.4 辨別相似問題的共同元素 P.13–17（活動 1.3–1.4、測試站 1.3）；計算思維見 P.18；1.6 解難程序 P.25 測試站 1.4。",
+    steps: [
+      "先默寫解難程序的五個步驟：界定問題 → 分析問題 → 設計算法 → 開發程式 → 測試及除錯。記清楚「收集數據」並不是其中一步。",
+      "用本卷甲部第 1、5、9 題做對照：展開編程前要先釐清服務對象及功能範圍（界定問題）；列出輸入輸出屬分析問題；繪畫流程圖屬設計算法；試運行發現錯誤後再改流程圖或程式，屬測試及除錯。"
+    ],
+    check: "合上筆記，用一句話區分「界定問題」與「分析問題」，並說出第 5 題為何建議兩位同學都屬測試及除錯。"
+  },
+  trace: {
+    id: "trace",
+    name: "空運行與追蹤表",
+    short: "空運行",
+    blurb: "逐步追蹤變量，並看清輸出的是哪一個值。",
+    book: "課本：2.1 空運行算法 P.35 例題 2.1；3.1 追蹤表 P.113–114 例題 3.1、活動 3.2 P.111、P.113–121；FOR「下至」見活動 2.6 P.77–78。",
+    steps: [
+      "每次空跑都畫一張簡單追蹤表，欄位包括步驟／變量／輸出。先寫初值，再一行行更新，最後才看「輸出」語句寫的是哪個變量。",
+      "特別留意：乘法先於加減、循環含不含兩端、輸出在循環內還是循環外、題目有時會放干擾變量（例如從未改變的條件）。"
+    ],
+    check: "自行重跑甲部第 12 題（核對輸出是 10, 7 不是 7, 10）及第 24–25 題（結束時 M＝32，但輸出是 B[4]＝30）。"
+  },
+  boolean: {
+    id: "boolean",
+    name: "布爾邏輯與複合條件",
+    short: "布爾邏輯",
+    blurb: "真值表、AND／OR／NOT，以及括號的讀法。",
+    book: "課本：2.2 布爾；P.62–63 真值表；測試站 2.5 P.67–68；測試站 2.6 P.70；比較運算／介乎（含頭尾）活動 2.3 P.51。",
+    steps: [
+      "先把每個子條件獨立判真假，再按括號組合。AND 先於 OR；NOT 先作用在緊接的條件上。",
+      "介乎某兩個數，須包含頭尾，寫成 (T >= 5) 及 (T <= 30) 這一類形式，不要寫成 > 或 < 而漏了邊界。"
+    ],
+    check: "重畫甲部第 10 題的四列真值表，確認只有「X 假、Y 真」為真；再代入第 11 題 X＝6、Y＝4、Z＝9，核對只有 C 為真。"
+  },
+  selection: {
+    id: "selection",
+    name: "選擇結構（如果／否則與多向選擇）",
+    short: "選擇結構",
+    blurb: "單向、雙向、巢狀與多向選擇，以及縮排所屬層級。",
+    book: "課本：2.2 選擇，例題 2.5 P.58–59、測試站 2.4 P.59–60、例題 2.5–2.6 P.58–66；縮排提示 P.51。",
+    steps: [
+      "讀巢狀「如果／否則」時，先看縮排：第一個「否則」通常屬於最接近的內層「如果」，不一定屬於外層。",
+      "多向選擇由高至低判斷，避免範圍重疊。例如印章兌換應先判斷 >= 8，再 >= 4，再 >= 1，最後才是否則。"
+    ],
+    check: "空跑甲部第 23 題：寫出外層、內層與最內層三個條件的真假，確認 W ← 200。然後按乙部第 3 題 (iv) 自行寫出 if-elif 偽代碼，再對照流程圖分支是否一致。"
+  },
+  loops: {
+    id: "loops",
+    name: "循環：前測、後測與無限循環",
+    short: "循環",
+    blurb: "何時先判斷、何時至少執行一次，以及循環為何停不下來。",
+    book: "課本：2.2 迭代；後測「重複…直至」見測試站 2.10 P.90–94；無限循環／前測見測試站 2.8 P.82–84；for 循環見活動 2.6 P.77–78。",
+    steps: [
+      "分清前測與後測：WHILE、FOR 屬前測（先判斷再執行，有可能一次也不做）；DO…WHILE、「重複…直至」屬後測（先執行再判斷，至少一次）。「重複…直至」在條件為真時結束。",
+      "把前測改寫為後測時，直至條件須為原條件的否定，AND 要變成 OR（德摩根定律）。",
+      "檢查無限循環：看循環條件會不會因為變量更新而變成假。若更新方向與結束條件相反，或旗標從未被改掉，就會停不下來；輸出若在循環外，便永遠不會執行。"
+    ],
+    check: "說明甲部第 7 題為何 5、0、−10 不會輸出「完成！」，而 12 會。再把第 16 題的前測條件改寫成後測，並核對兩算法都執行 5 次、最終 A＝11、B＝75。"
+  },
+  flowchart: {
+    id: "flowchart",
+    name: "流程圖符號與結構",
+    short: "流程圖",
+    blurb: "橢圓、矩形、菱形、平行四邊形，以及圖中的循環類型。",
+    book: "課本：2.1 算法與流程圖 P.32–44（例題 2.1–2.3）；後測測試站 2.10 P.90–94；for 循環活動 2.6 P.77–78、測試站 2.8 P.82–84。",
+    steps: [
+      "記熟四種常用符號：橢圓是開始／結束框，矩形是處理框，菱形是決策框，平行四邊形是輸入／輸出框（判斷／決定／終止符等通用別稱也可以）。",
+      "讀流程圖時，看判斷框出現在循環體之前還是之後，以及計數器如何更新，才能分辨 while、重複…直至 與 for。"
+    ],
+    check: "不看筆記，畫出乙部第 1 題四種符號並寫名稱。再說明甲部第 20 題為何是「重複…直至」及「for」，不是 while。"
+  },
+  array: {
+    id: "array",
+    name: "陣列：結構、遍歷與更新",
+    short: "陣列",
+    blurb: "名稱、大小、項目與索引，以及用循環處理陣列。",
+    book: "課本：3.2 數據結構（陣列）；活動 3.3 P.125–126；3.3 陣列基本算法 P.127–133（例題 3.3、測試站 3.3）；陣列移位／加入刪除見活動 3.6 P.150、例題 3.5 P.151–152。3.2 起始頁碼進度表未列，故不臆測。",
+    steps: [
+      "分清陣列名稱、大小、項目和索引。本卷陣列索引由 1 開始，空跑時不要把第一個項目當成索引 0。",
+      "遍歷時檢查循環有沒有初值、有沒有遞增，以及條件是 i < n 還是 i ≤ n，以免漏掉最後一個元素。",
+      "更新陣列（左旋、互換、相鄰交換）必須先用暫存，再逐步追蹤每一格的新值，不要在腦裏一次過「想像」結果。"
+    ],
+    check: "寫出甲部第 18 題四個標籤的配對；空跑第 21 題確認大於 3 的有 3 個。然後從 STEAM 左旋後的 T E A M S 起，重做乙部第 3 題 (ii)(iii) 的短空跑。"
+  },
+  debug: {
+    id: "debug",
+    name: "改正偽代碼與邏輯錯誤",
+    short: "改正偽代碼",
+    blurb: "找出條件、索引、賦值符號和旗標被寫錯的地方。",
+    book: "課本：3.3 陣列輸入與循環 P.125–133；3.4 邏輯錯誤 P.157–158（活動 3.7、測試站 3.7）；Flag 見 P.135 擴闊視野。",
+    steps: [
+      "改正前先重讀題目要求，再逐行問：循環上界對不對？當／如果的條件方向對不對？索引是否仍指向目前的 i？用的是賦值 ← 還是比較＝？",
+      "處理旗標時，初值與「發現錯誤時應改成甚麼」要相反：若一開始假設全部合格（真），發現不合格就應改為假，不能再寫成真。"
+    ],
+    check: "對照乙部第 2 題 (A) 九行，說出每行為何要改或不用改。再指出第 4 題 (v) 的錯誤行，並寫出改正後的 flag ← 假。"
+  },
+  types: {
+    id: "types",
+    name: "數據類型",
+    short: "數據類型",
+    blurb: "整數、實數／浮點數與布爾，以及選用理由。",
+    book: "課本：2.1 數據類型 P.32–44（整數、實數、布爾）。",
+    steps: [
+      "選類型時先看數據會不會有小數、會不會做運算，以及是否只有是／否兩種狀態。",
+      "完成時間常用實數／浮點數；號碼布編號常用整數（若說明可含字元或前導 0，寫字串也可以理解）；是否完成賽事則用布爾。"
+    ],
+    check: "不看書，寫出乙部第 4 題 (i) 三個變量的類型，並各用一句話說明原因。"
+  },
+  naming: {
+    id: "naming",
+    name: "變量命名規則（本卷甲部第 4 題）",
+    short: "命名規則",
+    blurb: "本題按題目所列規則判斷哪些名稱可以用。",
+    book: "課本：本冊以偽代碼為主，沒有對應的 Python 變量命名專頁或頁碼；對卷依題目規則。變量／數據類型概念見 2.1 P.32–44。",
+    steps: [
+      "溫習本題四個名稱即可，不必另外自學編程語言課程。記住：可以用下劃線開頭；名稱中不能有 $；含有 for 字樣的標識符仍然可以使用。",
+      "對照：(1) _2ndPlayer 可以；(2) user_name$ 不可以；(3) total_mark_1 可以；(4) for_loop 可以。答案是 (1)(3)(4)。"
+    ],
+    check: "遮住答案，再判斷一次這四個名稱哪個不正確，並說出原因。"
+  }
+};
+
+function item(cfg) { return cfg; }
+
+const ITEMS = [
+  item({id:"A01", section:"A", group:"A", qLabel:"第 1 題", label:"智能儲存櫃：展開編程前應先做甚麼", topics:["problem"], marks:1,
+    answer:"C",
+    point:"展開編程前應先釐清服務對象及具體功能範圍，屬「界定問題」。繪畫線稿規劃按鈕及標籤屬界面設計；列出輸入數據及預期輸出屬分析問題；繪畫流程圖展示邏輯屬設計算法。"}),
+  item({id:"A02", section:"A", group:"A", qLabel:"第 2 題", label:"抽出最慢學生直至餘下 4 人", topics:["trace"], marks:1,
+    answer:"D",
+    point:"原有 20 人，步驟二每次抽出秒數最大（最慢）者，直至餘下 4 人，故執行 20−4＝16 次。餘下的是沒有被抽出的最快 4 人。常見錯誤是把次數算成 4，或把餘下的說成最慢。"}),
+  item({id:"A03", section:"A", group:"A", qLabel:"第 3 題", label:"避免重複解難的方法", topics:["problem"], marks:1,
+    answer:"B",
+    point:"「避免浪費時間重複解難」對應辨別相似問題的共同元素，即模式識別。分而治之、由上而下屬拆解問題；逐步求精是把步驟精益求精，皆非本題重點。"}),
+  item({id:"A04", section:"A", group:"A", qLabel:"第 4 題", label:"哪些是正確的變量名稱", topics:["naming"], marks:1,
+    answer:"D",
+    point:"依本題規則：(1) _2ndPlayer 可以（可用下劃線開頭）；(2) user_name$ 不可以（$ 不是合法字符）；(3) total_mark_1 可以；(4) for_loop 可以。故為 (1)(3)(4)。本冊以偽代碼為主，尚未教授編程語言課程，溫習時記住本題規則即可。"}),
+  item({id:"A05", section:"A", group:"A", qLabel:"第 5 題", label:"試運行出錯：甲重繪流程圖、乙修改程式", topics:["problem"], marks:1, suggest:true,
+    answer:"建議 D（B 可討論）",
+    point:"題幹已進入試運行並發現應付金額不正確。甲重繪流程圖以調整計價步驟，乙修改程式語句，建議視兩人皆處於「測試及除錯」階段，正答為 D。若按產出物把重繪流程圖看成回到「設計算法」、改程式看成「開發程式」，B 也講得通；老師對卷時會說明差異，選 B 且理由清楚者可酌情。A、C 的階段配對不正確。"}),
+  item({id:"A06", section:"A", group:"A", qLabel:"第 6 題", label:"前測循環與後測循環的描述", topics:["loops"], marks:1,
+    answer:"C",
+    point:"WHILE 先判斷再執行，屬前測；DO…WHILE 先執行再判斷，屬後測。A 把「至少執行一次」安在前測上（應屬後測）；B 把「先判斷再執行」安在後測上（應屬前測）；D 把 FOR（前測）與 REPEAT…UNTIL（後測）說反。"}),
+  item({id:"A07", section:"A", group:"A", qLabel:"第 7 題", label:"哪些輸入令算法不輸出「完成！」", topics:["loops"], marks:1,
+    answer:"C",
+    point:"「輸出完成！」在循環外。若 (N/5) 的餘數＝0，則 if 永不成立，flag 一直為 True，形成無限循環，不會走到輸出。5、0、−10 的餘數皆為 0；12 的餘數為 2，會輸出。故為 (1)(3)(4)。若疑問負數餘數，按數學整除：−10＝5×(−2)+0，餘數為 0。"}),
+  item({id:"A08", section:"A", group:"A", qLabel:"第 8 題", label:"承上題：不輸出的主要原因", topics:["loops"], marks:1,
+    answer:"B",
+    point:"主因是無限循環。輸出語句在循環外，位置並無錯誤；flag 已初始化為 True，並非未初始化。本題屬邏輯問題，不是語法錯誤。"}),
+  item({id:"A09", section:"A", group:"A", qLabel:"第 9 題", label:"哪項不屬於解難程序", topics:["problem"], marks:1,
+    answer:"A",
+    point:"解難程序步驟為：界定問題 → 分析問題 → 設計算法 → 開發程式 → 測試及除錯。「收集數據」不在其中。"}),
+  item({id:"A10", section:"A", group:"A", qLabel:"第 10 題", label:"與真值表相配合的邏輯運算", topics:["boolean"], marks:1,
+    answer:"A",
+    point:"表中四列只有「X 假、Y 真」時結果為真，其餘皆假。這正是 (NOT X) AND Y：必須 X 為假且 Y 為真。"}),
+  item({id:"A11", section:"A", group:"A", qLabel:"第 11 題", label:"X＝6、Y＝4、Z＝9：哪個布爾算式為真", topics:["boolean"], marks:1,
+    answer:"C",
+    point:"先算三個子條件：X+Y≤Z → 10≤9 為假；Z−X>Y → 3>4 為假；Z>Y → 9>4 為真。再按卷上各選項的括號代入（AND 先於 OR），只有 C 為真。"}),
+  item({id:"A12", section:"A", group:"A", qLabel:"第 12 題", label:"賦值與運算優先次序的空跑", topics:["trace"], marks:1,
+    answer:"D",
+    point:"乘法先於減法：R ← P − Q×2 ＝ 10−6 ＝ 4，不是 (10−3)×2。接着 P ← R+Q ＝ 7，Q ← P×2−R ＝ 10。輸出 Q, P → 10, 7。常見錯誤是弄反輸出次序，或算錯乘法優先。"}),
+  item({id:"A13", section:"A", group:"A", qLabel:"第 13 題", label:"FOR k 由 8 下至 3：輸出 count", topics:["trace","loops"], marks:1,
+    answer:"A",
+    point:"count 初值 0。k 由 8 下至 3（含兩端，共 6 次）。k≥5 則 +10（8、7、6、5 共 40），否則 +1（4、3 得 42）。輸出在循環外，結果是 42。"}),
+  item({id:"A14", section:"A", group:"A", qLabel:"第 14 題", label:"令 total＝330 的輸入歲數", topics:["selection","trace"], marks:1,
+    answer:"C",
+    point:"withcard 初始化為 False 後從未被改變，屬干擾項。條件等價於 age≥12：成立則 fee＝120，否則 fee＝70。6、8、11、15 → 70+70+70+120＝330。其他組合會得到 430、380 或 480。"}),
+  item({id:"A15", section:"A", group:"A", qLabel:"第 15 題", label:"前測輸出「*」的個數與最終 N", topics:["loops","trace"], marks:1,
+    answer:"C",
+    point:"N 初值 1。前測條件為 N<13：每次先輸出 *，再 N ← N+3，並在循環內輸出當前 N。N 經過 1、4、7、10 共輸出 4 個 *，之後 N＝13 停止。最終 N＝13。"}),
+  item({id:"A16", section:"A", group:"A", qLabel:"第 16 題", label:"前測改寫為後測的直至條件", topics:["loops"], marks:1,
+    answer:"B",
+    point:"算法 1 的前測條件是 (A≤10) AND (B>50)。改寫為「重複…直至」時，直至條件須為其否定，即 (A>10) OR (B≤50)（德摩根定律；AND 要變 OR）。兩算法都執行 5 次，最終 A＝11、B＝75。"}),
+  item({id:"A17", section:"A", group:"A", qLabel:"第 17 題", label:"哪個輸入會導致無限循環", topics:["loops"], marks:1,
+    answer:"C",
+    point:"前測條件為 X>0。進入後 Y 與 X 均遞增，X 只會再增大。輸入 −3 或 0 一開始就不進入循環；輸入 5 會進入且永遠不會讓 X≤0，故為無限循環。"}),
+  item({id:"A18", section:"A", group:"A", qLabel:"第 18 題", label:"陣列圖示四個標籤的配對", topics:["array"], marks:1,
+    answer:"D",
+    point:"對應為：(i) 陣列名稱　(ii) 陣列大小　(iii) 陣列項目　(iv) 陣列索引。不要把陣列名稱寫成變量名稱，也不要調亂大小、項目與索引的位置。"}),
+  item({id:"A19", section:"A", group:"A", qLabel:"第 19 題", label:"哨兵值 999：輸出 sum", topics:["loops","trace"], marks:1,
+    answer:"A",
+    point:"sum 初值 10，count 初值 0。前測當 K<>999 才累加。輸入 5 → sum＝15、count＝1；輸入 15 → 先得 30，因 count≥2 再減回 15；讀到 999 即結束，20 尚未讀入循環。輸出 15。常見錯誤是忘記初值、忘記扣回，或把 20 也加進去。"}),
+  item({id:"A20", section:"A", group:"A", qLabel:"第 20 題", label:"流程圖出現哪些循環控制結構", topics:["flowchart","loops"], marks:1,
+    answer:"C",
+    point:"左側判斷在循環體之後，條件為真則結束，屬「重複…直至」（後測）。右側先給 i 初值，判斷 i≤最終值後才進入主體，並在體內 i ← i+1，屬 for 循環。故為「重複…直至」及「for」。"}),
+  item({id:"A21", section:"A", group:"A", qLabel:"第 21 題", label:"陣列 A 中大於 3 的個數（算法 1）", topics:["array","trace"], marks:1,
+    answer:"B",
+    point:"A 含 5 個整數，索引由 1：A[1..5]＝3, 7, 4, 9, 2。大於 3 的有 7、4、9，共 3 個。A[1]＝3 並不大於 3。"}),
+  item({id:"A22", section:"A", group:"A", qLabel:"第 22 題", label:"算法 2 要與算法 1 有相同輸出，至少須改幾處", topics:["array","debug"], marks:1, suggest:true,
+    answer:"建議 B（2 處）",
+    point:"算法 2 未給 i 初值，循環體內也沒有 i ← i+1。題目要求與算法 1「有相同輸出」，且用「至少」。補上 i ← 1 及 i ← i+1 兩處後，會檢查 A[1] 至 A[4]；A[5]＝2 並不大於 3，即使不檢查，輸出仍為 3。故最少 2 處已夠。若要一般情況等價（任何數據都必須檢查全部 5 個元素），還須改循環條件，即共 3 處。對卷以 2 處為正答；若答 3 且能指出要改條件，老師可酌情。"}),
+  item({id:"A23", section:"A", group:"A", qLabel:"第 23 題", label:"巢狀選擇：輸出 W", topics:["selection","trace"], marks:1,
+    answer:"A",
+    point:"A＝15、B＝8、C＝5。注意縮排：第一個「否則」屬於內層「如果」，不是外層。外層 (A<B+C) 或 (A＝15) 為真（15<13 為假，但 A＝15 為真）。內層 (B>2×C) 及 (C<>5) 為假，走內層否則。最內層 A>B+C → 15>13 為真，故 W ← 200。不會走到 300 或 400。"}),
+  item({id:"A24", section:"A", group:"A", qLabel:"第 24 題", label:"陣列 B 與倍增 M：結束時 M 的值", topics:["array","trace"], marks:1,
+    answer:"C",
+    point:"初值 i＝1、B[1]＝2、M＝4。當 i<4：先 i ← i+1，再 B[i] ← B[i−1]+M，然後 M ← M×2。三輪之後分別得 M＝8、16、32。結束時 M＝32。"}),
+  item({id:"A25", section:"A", group:"A", qLabel:"第 25 題", label:"承上題：算法的輸出", topics:["array","trace"], marks:1,
+    answer:"B",
+    point:"算法最後執行「輸出 B[4]」。由上題追蹤，B[4]＝30。不要誤把結束時的 M（32）當成輸出。"})
+];
+
+const B_ITEMS = [
+  item({id:"B1a", section:"B", group:"B1", qLabel:"第 1 題 (a)", label:"橢圓形符號的名稱", topics:["flowchart"], marks:1,
+    answer:"開始／結束框",
+    point:"橢圓（或圓角框）表示開始或結束，也可稱為終止符、端點。"}),
+  item({id:"B1b", section:"B", group:"B1", qLabel:"第 1 題 (b)", label:"矩形符號的名稱", topics:["flowchart"], marks:1,
+    answer:"處理框",
+    point:"矩形表示處理或過程，例如賦值、計算。"}),
+  item({id:"B1c", section:"B", group:"B1", qLabel:"第 1 題 (c)", label:"菱形符號的名稱", topics:["flowchart"], marks:1,
+    answer:"決策框",
+    point:"菱形表示判斷、決定或決策，例如「如果」的條件。"}),
+  item({id:"B1d", section:"B", group:"B1", qLabel:"第 1 題 (d)", label:"平行四邊形符號的名稱", topics:["flowchart"], marks:1,
+    answer:"輸入／輸出框",
+    point:"平行四邊形表示輸入或輸出（I/O）。"}),
+
+  item({id:"B2A1", section:"B", group:"B2A", qLabel:"第 2 題 (A) 行 1", label:"聲明 aiagent[ ] 為長度 8 的陣列", topics:["array","debug"], marks:0.5,
+    answer:"不用改",
+    point:"聲明長度 8 正確，與題目「aiagent[1] 至 aiagent[8]」相符，無須修改。若答卷上此格曾全黑而不能填寫、因而留空，該行不扣分。"}),
+  item({id:"B2A2", section:"B", group:"B2A", qLabel:"第 2 題 (A) 行 2", label:"設 i 由 1 至 9", topics:["array","debug"], marks:1,
+    answer:"設 i 由 1 至 8",
+    point:"陣列只有 8 個位置，循環上界應為 8，不是 9，否則會超出範圍。"}),
+  item({id:"B2A3", section:"B", group:"B2A", qLabel:"第 2 題 (A) 行 3", label:"輸入 aiagent[i]", topics:["array","debug"], marks:0.5,
+    answer:"不用改",
+    point:"在正確的循環內輸入 aiagent[i]，這一行本身正確。"}),
+  item({id:"B2A4", section:"B", group:"B2A", qLabel:"第 2 題 (A) 行 4", label:"當 aiagent[i] >= 0 執行", topics:["debug","loops"], marks:1,
+    answer:"當 aiagent[i] < 0 執行",
+    point:"這是「若為負數則重新輸入直至有效」的後續循環，條件應為 < 0（或 ≤ −1），不是原來的 >= 0。"}),
+  item({id:"B2A5", section:"B", group:"B2A", qLabel:"第 2 題 (A) 行 5", label:"輸入 aiagent[i − 1]", topics:["array","debug"], marks:1,
+    answer:"輸入 aiagent[i]",
+    point:"重新輸入時仍應寫入目前的 aiagent[i]，不要改到前一個索引 i−1。"}),
+  item({id:"B2A6", section:"B", group:"B2A", qLabel:"第 2 題 (A) 行 6", label:"如果 aiagent[i] ＞ 0 則", topics:["debug"], marks:1,
+    answer:"如果 aiagent[i] = 0 則",
+    point:"題目要求：若輸入為 0，則改存預設值 100。條件應檢查＝0，不是 ＞0。"}),
+  item({id:"B2A7", section:"B", group:"B2A", qLabel:"第 2 題 (A) 行 7", label:"aiagent[i] = 100", topics:["debug"], marks:1,
+    answer:"aiagent[i] ← 100",
+    point:"必須把比較用的 ＝ 改為賦值 ←，不可只改右邊的 100。"}),
+  item({id:"B2A8", section:"B", group:"B2A", qLabel:"第 2 題 (A) 行 8", label:"如果 aiagent[i] ＜ 1000 則", topics:["debug"], marks:1,
+    answer:"如果 aiagent[i] > 1000 則",
+    point:"題目要求大於 1000 才封頂，條件方向應為 > 1000，不是 ＜ 1000。"}),
+  item({id:"B2A9", section:"B", group:"B2A", qLabel:"第 2 題 (A) 行 9", label:"aiagent[i] ← aiagent[i]+1000", topics:["debug"], marks:1,
+    answer:"aiagent[i] ← 1000",
+    point:"封頂是把數值改為 1000，不是再加 1000。"}),
+
+  item({id:"B2Bexp", section:"B", group:"B2B", qLabel:"第 2 題 (B) 擴充性", label:"使用陣列在擴充性方面的優勝之處", topics:["array"], marks:1,
+    answer:"助手數目改變時，只需改陣列大小及循環上界，不必再新增大量變量名稱。",
+    point:"意思正確即可，例如「加多一個助手時不用加新變量」。"}),
+  item({id:"B2Brep", section:"B", group:"B2B", qLabel:"第 2 題 (B) 重複處理", label:"使用陣列在重複處理方面的優勝之處", topics:["array"], marks:1,
+    answer:"可配合 FOR／WHILE，以同一段邏輯依次處理 aiagent[i]，避免為每個變量重複書寫輸入及驗證程式碼。",
+    point:"意思正確即可，例如「用循環一次過處理」。"}),
+
+  item({id:"B3i1", section:"B", group:"B3i", qLabel:"第 3 題 (i) 第 1 行", label:"temp 填空（暫存）", topics:["array","debug"], marks:1,
+    answer:"temp ← Display[1]",
+    point:"左旋前須先把 Display[1] 暫存，否則第一格被覆蓋後，原來的「S」就會丟失。變量名稱不同但用途等同（例如 t）也可以。"}),
+  item({id:"B3i2", section:"B", group:"B3i", qLabel:"第 3 題 (i) 第 2 行", label:"設 i 由 …（循環上界）", topics:["array"], marks:1,
+    answer:"1 至 4",
+    point:"五個元素左移時，循環由 1 至 4，把後一格移到前一格，最後再把暫存放到第 5 格。"}),
+  item({id:"B3i3", section:"B", group:"B3i", qLabel:"第 3 題 (i) 第 3 行", label:"Display[i] 填空（逐格左移）", topics:["array"], marks:1,
+    answer:"Display[i] ← Display[i+1]",
+    point:"把後一格的內容移到目前這一格，完成左移。方向相反會得到右旋，與題目演示不符。"}),
+  item({id:"B3i4", section:"B", group:"B3i", qLabel:"第 3 題 (i) 第 4 行", label:"把暫存放回陣列末項", topics:["array"], marks:1,
+    answer:"Display[5] ← temp",
+    point:"原來的第一個字符（S）要放到最後一格，才會由 STEAM 變成 TEAMS。"}),
+
+  item({id:"B3ii", section:"B", group:"B3ii", qLabel:"第 3 題 (ii)", label:"第 2 次更新後的 Display[ ]（互換首尾）", topics:["array","trace"], marks:2,
+    answer:"S, E, A, M, T",
+    point:"承接 (i) 之後為 T E A M S。算法 2 互換 [1] 與 [5]，得到 S E A M T。須寫短空跑，不要只憑記憶。"}),
+  item({id:"B3iii", section:"B", group:"B3iii", qLabel:"第 3 題 (iii)", label:"第 3 次更新後的 Display[ ]（相鄰交換）", topics:["array","trace"], marks:4,
+    answer:"S, A, M, T, E",
+    point:"承接 (ii) 的 S E A M T。i 由 2 至 4，每次交換 Display[i] 與 Display[i+1]：i＝2 得 S A E M T；i＝3 得 S A M E T；i＝4 得 S A M T E。"}),
+
+  item({id:"B3ivc", section:"B", group:"B3iv", qLabel:"第 3 題 (iv) 偽代碼", label:"印章換領的多向選擇偽代碼", topics:["selection"], marks:5,
+    answer:"如果 stamp >= 8 則輸出「羅生$20 小食部券」；否則如果 stamp >= 4 則輸出「雪糕券」；否則如果 stamp >= 1 則輸出「小禮物」；否則輸出「下次努力，謝謝參與」。",
+    point:"由高至低判斷，避免範圍重疊。等價寫法（例如把 4 至 7 寫成 stamp>=4 及 stamp<=7）也可以。介乎須含頭尾。"}),
+  item({id:"B3ivf", section:"B", group:"B3iv", qLabel:"第 3 題 (iv) 流程圖", label:"與偽代碼一致的多向選擇流程圖", topics:["selection","flowchart"], marks:6,
+    answer:"流程圖須與上述 if-elif 分支一致：開始後輸入 stamp，再依次判斷 stamp>=8、>=4、>=1，對應四種輸出後結束。",
+    point:"判斷條件要清楚，符號使用要正確（開始／結束用橢圓，輸入輸出用平行四邊形，判斷用菱形，處理用矩形）。建議評分約偽代碼 5 分＋流程圖 6 分。"}),
+
+  item({id:"B4iT", section:"B", group:"B4i", qLabel:"第 4 題 (i) 變量 T", label:"完成時間 T 的數據類型與原因", topics:["types"], marks:2,
+    answer:"實數／浮點數。跑步成績須以小數分勝負，不宜只用整數。",
+    point:"實數、浮點數、real、float 等同，原因意思正確即可。"}),
+  item({id:"B4ibib", section:"B", group:"B4i", qLabel:"第 4 題 (i) 變量 bib", label:"號碼布編號 bib 的數據類型與原因", topics:["types"], marks:2,
+    answer:"整數。號碼布不會出現小數，但仍可能涉及運算。",
+    point:"若寫字串並合理說明編號可含字元或前導 0，老師可酌情給分。"}),
+  item({id:"B4ifin", section:"B", group:"B4i", qLabel:"第 4 題 (i) 變量 finished", label:"是否完成賽事 finished 的數據類型與原因", topics:["types"], marks:2,
+    answer:"布爾。只有完成與否兩種狀態。",
+    point:"寫邏輯、Boolean 或真假值亦可。"}),
+
+  item({id:"B4ii", section:"B", group:"B4ii", qLabel:"第 4 題 (ii)", label:"有效成績（介乎 5 至 30）的布爾算式", topics:["boolean"], marks:1,
+    answer:"(T >= 5) 及 (T <= 30)",
+    point:"介乎須包含 5 與 30。AND、大寫或小寫 t、≥ 與 ≤、寫成 5 ≤ T 及 T ≤ 30 均可。誤用 >、< 會漏掉邊界。"}),
+
+  item({id:"B4iii1", section:"B", group:"B4iii", qLabel:"第 4 題 (iii) 循環條件", label:"當 ________ 執行（哨兵值）", topics:["loops"], marks:2,
+    answer:"當 T <> -1 執行",
+    point:"以 −1 表示已無更多記錄。可寫 T != -1、T ≠ -1 或 T <> −1。這是前測：先判斷才進入循環體。"}),
+  item({id:"B4iii2", section:"B", group:"B4iii", qLabel:"第 4 題 (iii) 累加", label:"total ← ________（只加有效成績）", topics:["loops"], marks:1,
+    answer:"total ← total + T",
+    point:"只在「如果 (T >= 5) 及 (T <= 30)」之內累加，不是每讀入一筆就加。"}),
+  item({id:"B4iii3", section:"B", group:"B4iii", qLabel:"第 4 題 (iii) 點算", label:"有效人數 count 的更新", topics:["loops"], marks:1,
+    answer:"count ← count + 1",
+    point:"同樣只在有效成績的「如果」之內加 1。與累加兩行次序對調但都在如果之內，也可以。"}),
+
+  item({id:"B4iv1", section:"B", group:"B4iv", qLabel:"第 4 題 (iv) 循環類型", label:"此循環屬前測還是後測？", topics:["loops"], marks:1,
+    answer:"前測",
+    point:"先「輸入 T」，再「當 T <> −1 執行」，屬前測：先判斷才決定是否進入循環體。"}),
+  item({id:"B4iv2", section:"B", group:"B4iv", qLabel:"第 4 題 (iv) 第一筆已是 −1", label:"第一筆記錄已是 −1 時，total 與 count 各為多少？原因？", topics:["loops"], marks:1,
+    answer:"皆為 0；條件不成立，循環體不執行。",
+    point:"兩個變量保持初值 0。若誤答後測，會以為循環體至少執行一次。"}),
+
+  item({id:"B4v1", section:"B", group:"B4v", qLabel:"第 4 題 (v) 錯誤行", label:"指出邏輯錯誤所在的行", topics:["debug"], marks:1,
+    answer:"行 4",
+    point:"原意是檢查全部成績是否都 ≥ 5。flag 初值為真，發現 T[i]<5 時應把 flag 改為假，但第 4 行誤寫成再賦值為真，錯誤永遠不會被記下。"}),
+  item({id:"B4v2", section:"B", group:"B4v", qLabel:"第 4 題 (v) 改正", label:"寫出改正後的該行", topics:["debug"], marks:1,
+    answer:"flag ← 假",
+    point:"可寫 flag ← False、flag ← 假。只指出行號而未改正，或改正正確但行號寫成行 3，老師或會酌情。"})
+];
+
+ITEMS.push.apply(ITEMS, B_ITEMS);
+const ITEM_MAP = Object.fromEntries(ITEMS.map(function (it) { return [it.id, it]; }));
+
+function escapeHtml(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+const ticks = new Set();
+let analysisOpen = false;
+
+function loadTicks() {
+  ticks.clear();
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    const arr = JSON.parse(raw);
+    if (Array.isArray(arr)) arr.forEach(function (id) { if (ITEM_MAP[id]) ticks.add(id); });
+  } catch (e) {}
+}
+function saveTicks() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(ticks))); } catch (e) {}
+}
+
+function isTicked(id) { return ticks.has(id); }
+
+function setTick(id, on) {
+  if (on) ticks.add(id); else ticks.delete(id);
+  const el = document.getElementById("cb-" + id);
+  if (el) el.checked = on;
+  const row = document.getElementById("row-" + id);
+  if (row) row.classList.toggle("checked", on);
+  const card = document.getElementById("shape-" + id);
+  if (card) card.classList.toggle("checked", on);
+  saveTicks();
+  updateCounts();
+  syncGroupBoxes();
+}
+
+function itemsOf(group) { return ITEMS.filter(function (it) { return it.group === group; }); }
+
+function syncGroupBoxes() {
+  document.querySelectorAll("[data-group-toggle]").forEach(function (box) {
+    const group = box.getAttribute("data-group-toggle");
+    const ids = itemsOf(group).map(function (it) { return it.id; });
+    const n = ids.filter(isTicked).length;
+    box.checked = n === ids.length && ids.length > 0;
+    box.indeterminate = n > 0 && n < ids.length;
+  });
+}
+
+function toggleGroup(group, on) {
+  itemsOf(group).forEach(function (it) { setTick(it.id, on); });
+}
+
+function marksA() {
+  return ITEMS.filter(function (it) { return it.section === "A" && isTicked(it.id); })
+    .reduce(function (s, it) { return s + it.marks; }, 0);
+}
+function marksB() {
+  return ITEMS.filter(function (it) { return it.section === "B" && isTicked(it.id); })
+    .reduce(function (s, it) { return s + it.marks; }, 0);
+}
+function countA() {
+  return ITEMS.filter(function (it) { return it.section === "A" && isTicked(it.id); }).length;
+}
+function countB() {
+  return ITEMS.filter(function (it) { return it.section === "B" && isTicked(it.id); }).length;
+}
+
+function updateCounts() {
+  const a = countA(), b = countB();
+  const text = (a === 0 && b === 0)
+    ? "尚未剔選答錯題目。"
+    : ("已剔選：甲部 " + a + "／25 題，乙部 " + b + " 個小題或行。");
+  const c1 = document.getElementById("live-counts");
+  const c2 = document.getElementById("bar-status");
+  if (c1) c1.textContent = text;
+  if (c2 && !analysisOpen) c2.textContent = text + " 完成後請按「產生我的分析」。";
+  else if (c2 && analysisOpen) c2.textContent = text + " 分析已按目前剔選更新。";
+}
+
+function topicTags(it) {
+  return it.topics.map(function (tid) {
+    const extra = it.suggest ? '<span class="tag suggest">建議答案</span>' : "";
+    return '<span class="tag">' + escapeHtml(TOPICS[tid].short) + "</span>" + extra;
+  }).join("");
+}
+
+function renderA() {
+  const host = document.getElementById("list-A");
+  host.innerHTML = ITEMS.filter(function (it) { return it.section === "A"; }).map(function (it) {
+    return '<div class="q-row' + (isTicked(it.id) ? " checked" : "") + '" id="row-' + it.id + '">' +
+      '<input type="checkbox" id="cb-' + it.id + '" data-id="' + it.id + '"' + (isTicked(it.id) ? " checked" : "") + ">" +
+      '<div class="q-label"><label for="cb-' + it.id + '"><strong>' + escapeHtml(it.qLabel) + "</strong>　" +
+      escapeHtml(it.label) + "</label></div>" +
+      '<div class="tags">' + topicTags(it) + "</div></div>";
+  }).join("");
+}
+
+function shapeSvg(kind) {
+  const svg = {
+    oval: '<svg width="92" height="48" viewBox="0 0 92 48" aria-hidden="true"><ellipse cx="46" cy="24" rx="40" ry="16" fill="none" stroke="#09254A" stroke-width="2.4"/></svg>',
+    rect: '<svg width="92" height="48" viewBox="0 0 92 48" aria-hidden="true"><rect x="16" y="10" width="60" height="28" fill="none" stroke="#09254A" stroke-width="2.4"/></svg>',
+    diamond: '<svg width="92" height="56" viewBox="0 0 92 56" aria-hidden="true"><polygon points="46,4 86,28 46,52 6,28" fill="none" stroke="#09254A" stroke-width="2.4"/></svg>',
+    para: '<svg width="92" height="48" viewBox="0 0 92 48" aria-hidden="true"><polygon points="22,10 86,10 70,38 6,38" fill="none" stroke="#09254A" stroke-width="2.4"/></svg>'
+  };
+  return svg[kind];
+}
+
+function groupHead(title, marks, group) {
+  return '<div class="group-head"><span>' + title + '</span><span class="marks">' + marks +
+    '</span></div><div class="group-actions"><label><input type="checkbox" data-group-toggle="' + group +
+    '"> 本題這一部分全部答錯</label></div>';
+}
+
+function subRows(group) {
+  return itemsOf(group).map(function (it) {
+    return '<div class="sub-row' + (isTicked(it.id) ? " checked" : "") + '" id="row-' + it.id + '">' +
+      '<input type="checkbox" id="cb-' + it.id + '" data-id="' + it.id + '"' + (isTicked(it.id) ? " checked" : "") + ">" +
+      '<div class="q-label"><label for="cb-' + it.id + '"><strong>' + escapeHtml(it.qLabel) + "</strong>　" +
+      escapeHtml(it.label) + (it.hint ? '<span class="hint">' + escapeHtml(it.hint) + "</span>" : "") +
+      "</label></div></div>";
+  }).join("");
+}
+
+function renderB() {
+  const host = document.getElementById("list-B");
+  const shapes = [
+    ["B1a", "oval", "(a)"],
+    ["B1b", "rect", "(b)"],
+    ["B1c", "diamond", "(c)"],
+    ["B1d", "para", "(d)"]
+  ].map(function (row) {
+    const id = row[0];
+    return '<div class="shape-card' + (isTicked(id) ? " checked" : "") + '" id="shape-' + id + '">' +
+      '<label for="cb-' + id + '">' + shapeSvg(row[1]) + "<span>" + row[2] + " 我答錯了</span></label>" +
+      '<input type="checkbox" id="cb-' + id + '" data-id="' + id + '"' + (isTicked(id) ? " checked" : "") + ">" +
+      "</div>";
+  }).join("");
+
+  host.innerHTML = [
+    '<details class="group" open><summary>第 1 題　流程圖符號名稱　<span class="marks">4 分（各 1 分）</span></summary>' +
+    '<div class="group-actions"><label><input type="checkbox" data-group-toggle="B1"> 四格全部答錯</label></div>' +
+    '<div class="shapes">' + shapes + "</div>" +
+    '<p class="lead" style="margin:0 16px 10px">請對照卷上的四個符號剔選。分析產生後才會顯示正確名稱，以免尚未覆習就看到答案。</p></details>',
+
+    '<details class="group" open><summary>第 2 題　aiagent[ ] 陣列　<span class="marks">10 分（A 8 分＋B 2 分）</span></summary>' +
+    groupHead("(A) 改正偽代碼（8 分）", "可按行剔選。行 1、行 3 在對卷時合為「不用改」的分數。", "B2A") +
+    subRows("B2A") +
+    groupHead("(B) 陣列較獨立變量優勝之處（2 分，各 1 分）", "", "B2B") +
+    subRows("B2B") + "</details>",
+
+    '<details class="group" open><summary>第 3 題　LED Wall 與印章換領　<span class="marks">21 分</span></summary>' +
+    groupHead("(i) 左旋更新偽代碼（4 分）", "四個填空各 1 分", "B3i") +
+    subRows("B3i") +
+    '<div class="group-head"><span>(ii) 第 2 次更新後的陣列（2 分）　｜　(iii) 第 3 次更新後的陣列（4 分）</span></div>' +
+    subRows("B3ii") + subRows("B3iii") +
+    groupHead("(iv) 印章換領：多向選擇（11 分）", "建議評分約偽代碼 5 分＋流程圖 6 分", "B3iv") +
+    subRows("B3iv") + "</details>",
+
+    '<details class="group" open><summary>第 4 題　環校跑算法　<span class="marks">15 分</span></summary>' +
+    groupHead("(i) 變量數據類型與原因（6 分，各 2 分）", "", "B4i") +
+    subRows("B4i") +
+    '<div class="group-head"><span>(ii) 有效成績的布爾算式（1 分）</span></div>' +
+    subRows("B4ii") +
+    groupHead("(iii) 前測哨兵循環填充（4 分）", "循環條件 2 分；累加、點算各 1 分", "B4iii") +
+    subRows("B4iii") +
+    groupHead("(iv) 前測或後測，以及第一筆已是 −1（2 分）", "", "B4iv") +
+    subRows("B4iv") +
+    groupHead("(v) 檢查全部成績是否 ≥ 5 的邏輯錯誤（2 分）", "指出錯誤行 1 分，改正 1 分", "B4v") +
+    subRows("B4v") + "</details>"
+  ].join("");
+}
+
+function topicStats() {
+  return Object.keys(TOPICS).map(function (tid) {
+    const items = ITEMS.filter(function (it) { return it.topics.indexOf(tid) >= 0; });
+    const missed = items.filter(function (it) { return isTicked(it.id); });
+    const totalM = items.reduce(function (s, it) { return s + it.marks; }, 0);
+    const missM = missed.reduce(function (s, it) { return s + it.marks; }, 0);
+    const rate = items.length ? missed.length / items.length : 0;
+    let level = "strong";
+    if (missed.length === 0) level = "strong";
+    else if (rate >= 0.5 || missM >= 4) level = "weak";
+    else level = "mid";
+    return { topic: TOPICS[tid], items: items, missed: missed, totalM: totalM, missM: missM, rate: rate, level: level };
+  });
+}
+
+function classifyWord(level) {
+  return level === "strong" ? "較掌握" : (level === "weak" ? "宜加強" : "尚可再穩固");
+}
+
+function renderAnalysis(opts) {
+  opts = opts || {};
+  analysisOpen = true;
+  const mount = document.getElementById("analysis-mount");
+  const stats = topicStats();
+  const a = countA(), b = countB();
+  const ma = marksA(), mb = marksB();
+  const totalWrong = a + b;
+
+  let html = '<section class="result" id="analysis" tabindex="-1"><h2>你的分析</h2>';
+  html += '<p>以下根據你目前剔選的錯題整理，方便覆習，<strong>不是正式分數</strong>。乙部按對卷配分估算；老師或會因等價寫法或酌情而與估算略有出入。</p>';
+
+  html += '<div class="stat-grid">';
+  html += '<div class="stat"><div class="k">甲部剔選為錯</div><div class="v">' + a + '／25</div><div class="k">估計失 ' + ma + " 分</div></div>";
+  html += '<div class="stat"><div class="k">乙部剔選為錯</div><div class="v">' + b + ' 項</div><div class="k">估計失 ' + (Number.isInteger(mb) ? mb : mb.toFixed(1)) + '／50 分</div></div>';
+  const lost = ma + mb;
+  const remain = 75 - lost;
+  html += '<div class="stat"><div class="k">全卷估計尚餘</div><div class="v">' + (Number.isInteger(remain) ? remain : remain.toFixed(1)) + '／75</div><div class="k">僅供複習參考</div></div>';
+  const weakN = stats.filter(function (s) { return s.missed.length && s.level === "weak"; }).length;
+  const midN = stats.filter(function (s) { return s.missed.length && s.level === "mid"; }).length;
+  html += '<div class="stat"><div class="k">需要溫習的課題</div><div class="v">' + (weakN + midN) + '</div><div class="k">按題目歸納，不是只按題號</div></div>';
+  html += "</div>";
+
+  if (totalWrong === 0) {
+    html += '<div class="congrats"><p><strong>恭喜你！</strong>你沒有剔選任何錯題，代表這份卷的課題你都答對了，或你認為自己已經掌握。這很值得肯定。</p>';
+    html += "<p>即使全對，也建議用下面的「鞏固小練習」再走一遍容易大意的地方，把空跑、前測改寫後測和陣列更新變得更穩定。</p></div>";
+    html += stretchBlock();
+    html += "</section>";
+    mount.innerHTML = html;
+    updateCounts();
+    if (opts.scroll) document.getElementById("analysis").scrollIntoView({ behavior: "smooth", block: "start" });
+    return;
+  }
+
+  html += '<div class="block"><h3>課題一覽</h3><div class="topic-grid">';
+  stats.forEach(function (s) {
+    const ok = s.items.length - s.missed.length;
+    const pct = s.items.length ? Math.round(100 * ok / s.items.length) : 100;
+    html += '<div class="topic-card ' + s.level + '"><h3>' + escapeHtml(s.topic.name) +
+      '<span class="badge ' + s.level + '">' + classifyWord(s.level) + "</span></h3>" +
+      '<div class="meter" aria-hidden="true"><span style="width:' + pct + '%"></span></div>' +
+      "<p>掌握約 " + ok + "／" + s.items.length + " 項";
+    if (s.missed.length) html += "；相關失分約 " + (Number.isInteger(s.missM) ? s.missM : s.missM.toFixed(1)) + " 分";
+    html += "。</p></div>";
+  });
+  html += "</div></div>";
+
+  const strengths = stats.filter(function (s) { return s.level === "strong"; });
+  html += '<div class="block"><h3>強項</h3>';
+  if (strengths.length === 0) {
+    html += "<p>這一次各課題都還有可修訂的地方，不必氣餒。先按下面的弱項與計劃，一次專攻一個概念，很快就會看到進步。</p>";
+  } else {
+    html += "<p>以下課題你大多答對了，顯示你已掌握相關概念。溫習時可先快速複習一遍，把主要時間留給較弱的部分。</p><ul>";
+    strengths.forEach(function (s) {
+      html += "<li><strong>" + escapeHtml(s.topic.name) + "</strong>：" + escapeHtml(s.topic.blurb) + " 本卷相關項目你都答對了。</li>";
+    });
+    html += "</ul>";
+  }
+  html += "</div>";
+
+  const weaknesses = stats.filter(function (s) { return s.missed.length > 0; })
+    .sort(function (a, b) { return b.missM - a.missM || b.rate - a.rate; });
+
+  html += '<div class="block"><h3>宜加強的地方</h3>';
+  html += "<p>同一概念的錯題會歸在一起，方便你一次把這個想法弄清楚，而不是只記住題號。</p>";
+  weaknesses.forEach(function (s) {
+    html += "<h4 style='color:#09254A;margin:16px 0 6px'>" + escapeHtml(s.topic.name) +
+      " <span class='badge " + s.level + "'>" + classifyWord(s.level) + "</span></h4>";
+    html += "<p>" + escapeHtml(s.topic.blurb) + "</p>";
+    var primary = s.missed.filter(function (it) { return it.topics[0] === s.topic.id; });
+    var secondary = s.missed.filter(function (it) { return it.topics[0] !== s.topic.id; });
+    primary.forEach(function (it) {
+      html += '<div class="item-explain"><p><strong>' + escapeHtml(it.qLabel) + "</strong>　" + escapeHtml(it.label) + "</p>";
+      html += "<p>" + escapeHtml(it.point) + "</p>";
+      html += '<p class="ans">正確答案：' + escapeHtml(it.answer) + "</p></div>";
+    });
+    if (secondary.length && !primary.length) {
+      html += "<p>相關錯題已在其主要課題中說明：";
+      html += secondary.map(function (it) { return escapeHtml(it.qLabel); }).join("、");
+      html += "。</p>";
+    } else if (secondary.length) {
+      html += "<p>另外亦見於：" + secondary.map(function (it) { return escapeHtml(it.qLabel); }).join("、") + "（詳細要點見該題的主要課題）。</p>";
+    }
+    html += '<p class="book">' + escapeHtml(s.topic.book) + "</p>";
+  });
+  html += "</div>";
+
+  html += buildPlan(weaknesses, strengths);
+  html += "</section>";
+  mount.innerHTML = html;
+  updateCounts();
+  const el = document.getElementById("analysis");
+  if (opts.scroll && el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function stretchBlock() {
+  return '<div class="block plan"><h3>鞏固小練習（約數天完成）</h3>' +
+    "<ol>" +
+    "<li>用追蹤表再空跑甲部第 12、19、23、24–25 題，確認運算次序、哨兵值、巢狀「否則」所屬層級，以及「輸出的是哪個變量」。</li>" +
+    "<li>把甲部第 16 題的前測條件用德摩根定律改寫成後測，核對兩算法都執行 5 次，最終 A＝11、B＝75。</li>" +
+    "<li>乙部第 3 題三次陣列更新自己重跑一遍；第 2 題 (A) 九行說出每行為何要改或不用改。</li>" +
+    "<li>用自己的話向同學解釋第 5 題為何建議 D，以及第 22 題「本卷相同輸出」與「一般等價」有何分別。</li>" +
+    "</ol>" +
+    "<p class='book'>" + escapeHtml("課本可按節次重溫：1.6 解難程序 P.25；2.2 多向選擇 例題 2.5–2.6 P.58–66；3.1 追蹤表 P.113–121；3.3 陣列 P.127–133；3.4 邏輯錯誤 P.157–158。") + "</p></div>";
+}
+
+function buildPlan(weaknesses, strengths) {
+  let html = '<div class="block plan"><h3>個人溫習計劃</h3>';
+  html += "<p>計劃只涵蓋本卷實際考過的課題，建議在往後一至兩個星期、配合日常功課分批完成。先處理失分較多或錯得較集中的概念，再補其餘項目。</p>";
+  const focus = weaknesses.slice(0, 4);
+  const later = weaknesses.slice(4);
+  html += "<ol>";
+  focus.forEach(function (s, i) {
+    html += "<li><strong>步驟 " + (i + 1) + "　" + escapeHtml(s.topic.name) + "</strong>";
+    html += "<ul>";
+    s.topic.steps.forEach(function (st) { html += "<li>" + escapeHtml(st) + "</li>"; });
+    html += "</ul><div class='self-check'><strong>自我檢查：</strong> " + escapeHtml(s.topic.check) + "</div>";
+    html += '<p class="book">' + escapeHtml(s.topic.book) + "</p></li>";
+  });
+  if (later.length) {
+    html += "<li><strong>其後補上：</strong> ";
+    html += later.map(function (s) { return escapeHtml(s.topic.name); }).join("、");
+    html += "。每個課題先重看上面「宜加強的地方」裏的錯題要點，再做該課題的自我檢查即可。</li>";
+  }
+  html += "<li><strong>最後回看強項：</strong> ";
+  if (strengths.length) {
+    html += "用 20 至 30 分鐘快速複習 " + strengths.map(function (s) { return escapeHtml(s.topic.name); }).join("、");
+    html += "，確保這些已掌握的概念不會因疏忽而回退。</li>";
+  } else {
+    html += "當較弱的課題練習過一輪後，再從本卷中挑兩道你最初較有把握的題目重做，核對是否已經穩定。</li>";
+  }
+  html += "</ol></div>";
+  return html;
+}
+
+function bindListEvents(root) {
+  root.addEventListener("change", function (ev) {
+    const t = ev.target;
+    if (t && t.getAttribute("data-id")) {
+      setTick(t.getAttribute("data-id"), t.checked);
+      if (analysisOpen) renderAnalysis({scroll:false});
+    }
+    if (t && t.getAttribute("data-group-toggle")) {
+      toggleGroup(t.getAttribute("data-group-toggle"), t.checked);
+      if (analysisOpen) renderAnalysis({scroll:false});
+    }
+  });
+}
+
+function showTab(which) {
+  const a = document.getElementById("panel-A");
+  const b = document.getElementById("panel-B");
+  const tabs = { A: "tab-A", B: "tab-B", all: "tab-all" };
+  Object.keys(tabs).forEach(function (k) {
+    document.getElementById(tabs[k]).setAttribute("aria-selected", k === which ? "true" : "false");
+  });
+  if (which === "A") { a.classList.remove("hidden"); b.classList.add("hidden"); }
+  else if (which === "B") { a.classList.add("hidden"); b.classList.remove("hidden"); }
+  else { a.classList.remove("hidden"); b.classList.remove("hidden"); }
+}
+
+function resetAll() {
+  if (!confirm("確定清除所有剔選，並移除本機瀏覽器中的紀錄？")) return;
+  Array.from(ticks).forEach(function (id) { setTick(id, false); });
+  ticks.clear();
+  saveTicks();
+  analysisOpen = false;
+  document.getElementById("analysis-mount").innerHTML = "";
+  updateCounts();
+  const c2 = document.getElementById("bar-status");
+  if (c2) c2.textContent = "已重設。請重新剔選答錯的題目。";
+}
+
+function printAnalysis() {
+  if (!analysisOpen) renderAnalysis({scroll:false});
+  window.print();
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+  loadTicks();
+  renderA();
+  renderB();
+  bindListEvents(document.getElementById("panel-A"));
+  bindListEvents(document.getElementById("panel-B"));
+  syncGroupBoxes();
+  updateCounts();
+  document.getElementById("tab-A").addEventListener("click", function () { showTab("A"); });
+  document.getElementById("tab-B").addEventListener("click", function () { showTab("B"); });
+  document.getElementById("tab-all").addEventListener("click", function () { showTab("all"); });
+  document.getElementById("btn-analyze").addEventListener("click", function () {
+    renderAnalysis({scroll:true});
+  });
+  document.getElementById("btn-print").addEventListener("click", printAnalysis);
+  document.getElementById("btn-reset").addEventListener("click", resetAll);
+});
+</script>
+</body>
+</html>
